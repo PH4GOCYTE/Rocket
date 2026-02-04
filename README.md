@@ -1,3 +1,3 @@
-# Rocket
+# Motor
 
-The Rocket  microarchitecture's source code will be available upon acceptance.
+The Motor microarchitecture's source code will be available upon acceptance.
